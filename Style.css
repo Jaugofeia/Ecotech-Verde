@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(224, 255, 220);
+    color: #000000;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #F5F5F5;
+    background-image: url(imagens/sim.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(52, 168, 83, 0.7); 
+}
+
+.hero-section .content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin: 0;
+    font-weight: 700;
+}
+
+.hero-section h2 {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+
+.missao {
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 25px;
+}
+
+.missao h3 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #1E5128;
+}
+
+.missao p {
+    font-size: 1.1em;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+
+.botao-cta {
+    display: inline-block;
+    padding: 15px 40px;
+   background-color: cornflowerblue;
+    color: #F5F5F5;
+    text-decoration: none;
+    border-radius: 50px; 
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.botao-cta:hover {
+   background-color: aqua;
+    transform: scale(1.05); 
+}
+
+
+footer {
+    background-color: #1E5128;
+    color: #F5F5F5;
+    text-align: center;
+    padding: 30px 20px;
+}
+    
+footer p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.ecotech{
+    font-size: 1000px;
+}
